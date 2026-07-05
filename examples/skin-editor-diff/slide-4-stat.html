@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>slide-4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #050F0F;
+    --fg: #DFEEF6;
+    --accent: #D59C00;
+    --accent-soft: #F0B429;
+    --diff-add: #3FB950;
+    --diff-del: #F85149;
+    --subtext: rgba(223, 238, 246, 0.72);
+    --muted: rgba(223, 238, 246, 0.4);
+    --border: rgba(223, 238, 246, 0.1);
+    --tabbg: #0A1414;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .canvas {
+    position: relative;
+    width: 1080px;
+    height: 1350px;
+    display: flex;
+    flex-direction: column;
+  }
+  .tabbar {
+    display: flex;
+    align-items: stretch;
+    background: var(--tabbg);
+    border-bottom: 1px solid var(--border);
+  }
+  .tab {
+    padding: 22px 32px;
+    font-size: 19px;
+    color: var(--muted);
+    border-right: 1px solid var(--border);
+  }
+  .tab.active {
+    color: var(--fg);
+    background: var(--bg);
+    border-bottom: 3px solid var(--accent);
+  }
+  .body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 72px 56px;
+  }
+  .statline {
+    font-size: 26px;
+    color: var(--muted);
+    margin-bottom: 32px;
+  }
+  .stat {
+    font-size: 128px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .stat .add { color: var(--diff-add); }
+  .stat .del { color: var(--diff-del); margin-left: 24px; }
+  .bar {
+    display: flex;
+    gap: 4px;
+    margin-top: 28px;
+  }
+  .bar span { width: 22px; height: 22px; border-radius: 3px; }
+  .bar .b-add { background: var(--diff-add); }
+  .bar .b-del { background: var(--diff-del); }
+  .headline {
+    margin-top: 64px;
+    font-family: 'Inter', sans-serif;
+    font-size: 58px;
+    font-weight: 800;
+    line-height: 1.16;
+    letter-spacing: -0.02em;
+    color: var(--fg);
+    max-width: 900px;
+  }
+  .headline .hl {
+    background: linear-gradient(100deg, var(--accent-soft), var(--accent));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .sub {
+    margin-top: 24px;
+    font-family: 'Inter', sans-serif;
+    font-size: 28px;
+    font-weight: 500;
+    color: var(--subtext);
+    max-width: 760px;
+  }
+  .footer {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 56px;
+    border-top: 1px solid var(--border);
+    font-size: 19px;
+  }
+  .wordmark { color: var(--muted); }
+  .dots { display: flex; gap: 10px; align-items: center; }
+  .pdot { width: 10px; height: 10px; border-radius: 50%; background: rgba(223, 238, 246, 0.18); }
+  .pdot.active { background: var(--accent); width: 28px; border-radius: 6px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="tabbar">
+      <div class="tab active">titulares.md</div>
+    </div>
+    <div class="body">
+      <div class="statline">titulares.md — 1 file changed</div>
+      <div class="stat"><span class="add">+11</span><span class="del">−10</span></div>
+      <div class="bar">
+        <span class="b-add"></span><span class="b-add"></span><span class="b-add"></span><span class="b-add"></span><span class="b-add"></span><span class="b-add"></span><span class="b-add"></span><span class="b-add"></span><span class="b-add"></span><span class="b-add"></span><span class="b-add"></span>
+        <span class="b-del"></span><span class="b-del"></span><span class="b-del"></span><span class="b-del"></span><span class="b-del"></span><span class="b-del"></span><span class="b-del"></span><span class="b-del"></span><span class="b-del"></span><span class="b-del"></span>
+      </div>
+      <div class="headline">Reescribí los <span class="hl">titulares</span> del primer carrusel más de 10 veces antes de aprobar uno</div>
+      <div class="sub">Así se ve un proceso creativo real, no la versión que después se publica.</div>
+    </div>
+    <div class="footer">
+      <span class="wordmark">stron.dev</span>
+      <div class="dots">
+        <span class="pdot"></span>
+        <span class="pdot"></span>
+        <span class="pdot"></span>
+        <span class="pdot active"></span>
+        <span class="pdot"></span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

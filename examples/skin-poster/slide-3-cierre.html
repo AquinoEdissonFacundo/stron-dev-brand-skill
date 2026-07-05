@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>slide-3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #050F0F;
+    --fg: #DFEEF6;
+    --accent: #D59C00;
+    --accent-soft: #F0B429;
+    --subtext: rgba(223, 238, 246, 0.72);
+    --muted: rgba(223, 238, 246, 0.45);
+    --line: rgba(223, 238, 246, 0.06);
+    --border: rgba(223, 238, 246, 0.09);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow: hidden;
+  }
+  .canvas {
+    position: relative;
+    width: 1080px;
+    height: 1350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 96px;
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 72px 72px;
+    background-position: center center;
+  }
+  .glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 1100px;
+    height: 900px;
+    background: radial-gradient(ellipse at center, rgba(213, 156, 0, 0.28) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .plus {
+    position: absolute;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 26px;
+    color: rgba(223, 238, 246, 0.18);
+    transform: translate(-50%, -50%);
+  }
+  .watermark {
+    position: absolute;
+    top: 34px;
+    right: 64px;
+    font-size: 300px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    color: transparent;
+    -webkit-text-stroke: 2px rgba(223, 238, 246, 0.09);
+    pointer-events: none;
+  }
+  .badge {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 24px;
+    border: 1px solid var(--border);
+    border-radius: 9999px;
+    background: rgba(223, 238, 246, 0.03);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 19px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--subtext);
+    width: fit-content;
+    align-self: flex-start;
+  }
+  .badge .pulse {
+    width: 11px; height: 11px; border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 14px 3px rgba(213, 156, 0, 0.65);
+  }
+  .content {
+    position: relative;
+    margin-top: auto;
+    margin-bottom: auto;
+    text-align: center;
+    max-width: 880px;
+  }
+  .headline {
+    font-size: 86px;
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+  }
+  .headline .hl {
+    background: linear-gradient(100deg, var(--accent-soft), var(--accent));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .subtext {
+    margin-top: 36px;
+    font-size: 34px;
+    font-weight: 500;
+    line-height: 1.45;
+    color: var(--subtext);
+  }
+  .footer {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 20px;
+  }
+  .wordmark { color: var(--muted); }
+  .dots { display: flex; gap: 10px; align-items: center; }
+  .pdot { width: 10px; height: 10px; border-radius: 50%; background: rgba(223, 238, 246, 0.18); }
+  .pdot.active { background: var(--accent); width: 28px; border-radius: 6px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="glow"></div>
+    <span class="plus" style="top: 96px; left: 396px;">+</span>
+    <span class="plus" style="top: 528px; left: 108px;">+</span>
+    <span class="plus" style="top: 1104px; left: 180px;">+</span>
+    <span class="plus" style="top: 816px; left: 900px;">+</span>
+    <div class="watermark">03</div>
+
+    <div class="badge"><span class="pulse"></span>La regla</div>
+
+    <div class="content">
+      <div class="headline">No automatizo el resultado. Automatizo el <span class="hl">proceso</span></div>
+      <div class="subtext">Automatizar no es dejar de pensar. Es dejar de repetir.</div>
+    </div>
+
+    <div class="footer">
+      <span class="wordmark">stron.dev</span>
+      <div class="dots">
+        <span class="pdot"></span>
+        <span class="pdot"></span>
+        <span class="pdot active"></span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

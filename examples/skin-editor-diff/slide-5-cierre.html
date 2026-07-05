@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>slide-5</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #050F0F;
+    --fg: #DFEEF6;
+    --accent: #D59C00;
+    --accent-soft: #F0B429;
+    --ok: #28C840;
+    --subtext: rgba(223, 238, 246, 0.72);
+    --muted: rgba(223, 238, 246, 0.4);
+    --border: rgba(223, 238, 246, 0.1);
+    --tabbg: #0A1414;
+    --card: #0A1414;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .canvas {
+    position: relative;
+    width: 1080px;
+    height: 1350px;
+    display: flex;
+    flex-direction: column;
+  }
+  .tabbar {
+    display: flex;
+    align-items: stretch;
+    background: var(--tabbg);
+    border-bottom: 1px solid var(--border);
+  }
+  .tab {
+    padding: 22px 32px;
+    font-size: 19px;
+    color: var(--muted);
+    border-right: 1px solid var(--border);
+  }
+  .tab.active {
+    color: var(--fg);
+    background: var(--bg);
+    border-bottom: 3px solid var(--ok);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .tab.active .saved { color: var(--ok); font-size: 16px; }
+  .body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 72px 56px;
+  }
+  .terminal {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+  }
+  .term-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--border);
+  }
+  .dot { width: 14px; height: 14px; border-radius: 50%; }
+  .dot.r { background: #FF5F57; }
+  .dot.y { background: #FEBC2E; }
+  .dot.g { background: #28C840; }
+  .term-title { margin-left: 12px; font-size: 18px; color: var(--muted); }
+  .term-body { padding: 30px 36px; font-size: 24px; line-height: 1.9; }
+  .prompt { color: var(--accent-soft); }
+  .ok { color: var(--ok); }
+  .muted2 { color: var(--muted); }
+  .headline {
+    margin-top: 72px;
+    font-family: 'Inter', sans-serif;
+    font-size: 68px;
+    font-weight: 800;
+    line-height: 1.16;
+    letter-spacing: -0.025em;
+    color: var(--fg);
+    max-width: 900px;
+  }
+  .headline .hl {
+    background: linear-gradient(100deg, var(--accent-soft), var(--accent));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .sub {
+    margin-top: 28px;
+    font-family: 'Inter', sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: var(--subtext);
+  }
+  .footer {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 56px;
+    border-top: 1px solid var(--border);
+    font-size: 19px;
+  }
+  .wordmark { color: var(--muted); }
+  .dots { display: flex; gap: 10px; align-items: center; }
+  .pdot { width: 10px; height: 10px; border-radius: 50%; background: rgba(223, 238, 246, 0.18); }
+  .pdot.active { background: var(--accent); width: 28px; border-radius: 6px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="tabbar">
+      <div class="tab active"><span class="saved">●</span>sistema-de-contenido.md</div>
+    </div>
+    <div class="body">
+      <div class="terminal">
+        <div class="term-bar">
+          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+          <span class="term-title">~/contenido-ig</span>
+        </div>
+        <div class="term-body">
+          <div><span class="prompt">$</span> git commit -m "versión final"</div>
+          <div><span class="ok">✓</span> <span class="muted2">1 file changed, todo lo demás, descartado</span></div>
+        </div>
+      </div>
+      <div class="headline">El resultado prolijo no es la <span class="hl">primera versión</span></div>
+      <div class="sub">Es la que sobrevivió a todas las demás.</div>
+    </div>
+    <div class="footer">
+      <span class="wordmark">stron.dev</span>
+      <div class="dots">
+        <span class="pdot"></span>
+        <span class="pdot"></span>
+        <span class="pdot"></span>
+        <span class="pdot"></span>
+        <span class="pdot active"></span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>slide-2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #050F0F;
+    --fg: #DFEEF6;
+    --accent: #D59C00;
+    --accent-soft: #F0B429;
+    --subtext: rgba(223, 238, 246, 0.72);
+    --muted: rgba(223, 238, 246, 0.45);
+    --line: rgba(223, 238, 246, 0.06);
+    --card: #0A1414;
+    --border: rgba(223, 238, 246, 0.09);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow: hidden;
+  }
+  .canvas {
+    position: relative;
+    width: 1080px;
+    height: 1350px;
+    display: flex;
+    flex-direction: column;
+    padding: 96px;
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 72px 72px;
+    background-position: center center;
+  }
+  .glow {
+    position: absolute;
+    top: 560px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1000px;
+    height: 760px;
+    background: radial-gradient(ellipse at center, rgba(213, 156, 0, 0.22) 0%, transparent 62%);
+    pointer-events: none;
+  }
+  .plus {
+    position: absolute;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 26px;
+    color: rgba(223, 238, 246, 0.18);
+    transform: translate(-50%, -50%);
+  }
+  .watermark {
+    position: absolute;
+    top: 34px;
+    right: 64px;
+    font-size: 300px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    color: transparent;
+    -webkit-text-stroke: 2px rgba(223, 238, 246, 0.09);
+    pointer-events: none;
+  }
+  .badge {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 24px;
+    border: 1px solid var(--border);
+    border-radius: 9999px;
+    background: rgba(223, 238, 246, 0.03);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 19px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--subtext);
+    width: fit-content;
+  }
+  .badge .pulse {
+    width: 11px; height: 11px; border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 14px 3px rgba(213, 156, 0, 0.65);
+  }
+  .content { position: relative; margin-top: 72px; max-width: 880px; }
+  .headline {
+    font-size: 62px;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+  .headline .hl {
+    background: linear-gradient(100deg, var(--accent-soft), var(--accent));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .subtext {
+    margin-top: 28px;
+    font-size: 33px;
+    font-weight: 500;
+    line-height: 1.45;
+    color: var(--subtext);
+  }
+  .table {
+    position: relative;
+    margin-top: 76px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 12px 0;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+  }
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 26px 40px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 24px;
+  }
+  .row + .row { border-top: 1px solid rgba(223, 238, 246, 0.06); }
+  .row .item { color: var(--subtext); }
+  .row .note { color: var(--muted); }
+  .row.head .item { color: var(--fg); font-weight: 600; }
+  .row.head .note { color: var(--accent-soft); font-weight: 600; }
+  .footer {
+    position: relative;
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 20px;
+  }
+  .wordmark { color: var(--muted); }
+  .dots { display: flex; gap: 10px; align-items: center; }
+  .pdot { width: 10px; height: 10px; border-radius: 50%; background: rgba(223, 238, 246, 0.18); }
+  .pdot.active { background: var(--accent); width: 28px; border-radius: 6px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="glow"></div>
+    <span class="plus" style="top: 96px; left: 396px;">+</span>
+    <span class="plus" style="top: 528px; left: 972px;">+</span>
+    <span class="plus" style="top: 1104px; left: 180px;">+</span>
+    <span class="plus" style="top: 816px; left: 900px;">+</span>
+    <div class="watermark">02</div>
+
+    <div class="badge"><span class="pulse"></span>Automatización</div>
+
+    <div class="content">
+      <div class="headline">Pasa con generar contenido, armar una propuesta para un cliente, o programar con un <span class="hl">asistente de IA</span></div>
+      <div class="subtext">El proceso se repite. El resultado, nunca.</div>
+    </div>
+
+    <div class="table">
+      <div class="row head"><span class="item">tarea</span><span class="note">resultado</span></div>
+      <div class="row"><span class="item">generar contenido</span><span class="note">distinto cada vez</span></div>
+      <div class="row"><span class="item">propuestas para clientes</span><span class="note">distinto cada vez</span></div>
+      <div class="row"><span class="item">programar con IA</span><span class="note">distinto cada vez</span></div>
+    </div>
+
+    <div class="footer">
+      <span class="wordmark">stron.dev</span>
+      <div class="dots">
+        <span class="pdot"></span>
+        <span class="pdot active"></span>
+        <span class="pdot"></span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
