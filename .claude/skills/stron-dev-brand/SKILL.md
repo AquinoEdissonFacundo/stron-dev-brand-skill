@@ -484,6 +484,41 @@ nuevo default.
   mismo formato (cuándo usarla, elementos, referencia viva) para que la
   próxima vez que Claude las use, las use bien.
 
+### 3a-quater. Skin alternativa: "release/changelog" (anuncios y lanzamientos)
+
+Cuarta piel visual, para posts de tipo anuncio (lanzamientos, actualidad,
+"esto salió/cambió"). Fondo sólido plano, sin grilla ni glow ni cards — la
+más minimalista de las cuatro. Referencias vivas incluidas:
+`examples/skin-release/*.html`.
+
+**Cuándo usarla:** anuncios de producto/herramienta, releases, actualidad
+("salió X"), cualquier post con sabor a "novedad". Mismo criterio que las
+otras skins: usarla de vez en cuando, no convertirla en el nuevo default.
+
+**Elementos de esta skin:**
+
+- **Tag de versión/categoría** arriba a la izquierda: pill con borde sutil,
+  JetBrains Mono, con un mini-badge interno de color de acento sólido
+  (fondo del acento, texto oscuro) para la parte "versión" (`v1.0.0`) —
+  reemplaza al badge pill + watermark del sistema base.
+- **Regla horizontal fina** (`1px solid` borde) debajo del tag, separando
+  header del contenido — único elemento decorativo de esta skin.
+- **Checklist de features**: card con filas separadas por borde sutil,
+  cada una con un check `✓` en verde (`#3FB950`) — para listar 2-4 puntos
+  cortos (ver `slide-2-checklist.html`).
+- **Quote callout**: comilla decorativa gigante (`"`, ~160px, color de
+  acento) arriba del titular, para una frase que funciona como cita/joya
+  (ver `slide-3-quote.html`).
+- **Lista con dots de color**: filas tipo card, cada una con un dot de color
+  distinto (acento / verde / azul) + nombre + descriptor en mono a la
+  derecha — para enumerar 3 opciones/categorías (ver `slide-4-lista.html`).
+- **Mockup de navegador** (la pieza más fuerte de esta skin): barra de
+  Chrome con 3 dots de tráfico + address bar mostrando una URL real, debajo
+  un mini-preview de página (título mono + descripción + badges tipo
+  GitHub). Usar solo con URLs/contenido real, nunca inventado (ver
+  `slide-5-browser-mockup.html`).
+- Footer igual al sistema base (wordmark + dots).
+
 ### 3b. Variante con imagen de fondo (cuando el usuario aporta una foto)
 
 Si el usuario pasa una imagen, **la imagen tiene que verse — por algo la

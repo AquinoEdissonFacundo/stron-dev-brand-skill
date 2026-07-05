@@ -27,16 +27,21 @@ skill ataca eso directamente:
 - **Memoria que crece**: `docs/ideas.md`, `publicados.md`, `learnings.md` y
   `metrics.md` — la skill deja de seguir reglas genéricas y empieza a seguir
   los datos reales de tu audiencia.
-- **3 sistemas de diseño en HTML/CSS puro** (ver `examples/`) para que el
+- **4 sistemas de diseño en HTML/CSS puro** (ver `examples/`) para que el
   feed no se sienta repetitivo: un sistema "poster" premium, uno de
-  "editor/git diff" para contenido sobre procesos, y uno "bento grid" al
-  estilo dashboard 2026 — todo sin depender de imágenes generadas por IA.
+  "editor/git diff" para contenido sobre procesos, uno "bento grid" al
+  estilo dashboard 2026, y uno "release/changelog" para anuncios — todo sin
+  depender de imágenes generadas por IA.
 
 ## Preview
 
-| Skin "poster" | Skin "editor/git diff" | Skin "bento grid" |
-|---|---|---|
-| ![poster](examples/previews/skin-poster.png) | ![editor diff](examples/previews/skin-editor-diff.png) | ![bento](examples/previews/skin-bento.png) |
+| Skin "poster" | Skin "editor/git diff" |
+|---|---|
+| ![poster](examples/previews/skin-poster.png) | ![editor diff](examples/previews/skin-editor-diff.png) |
+
+| Skin "bento grid" | Skin "release/changelog" |
+|---|---|
+| ![bento](examples/previews/skin-bento.png) | ![release](examples/previews/skin-release.png) |
 
 ## Instalación
 

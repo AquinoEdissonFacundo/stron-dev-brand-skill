@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>slide-4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #050F0F;
+    --fg: #DFEEF6;
+    --accent: #D59C00;
+    --accent-soft: #F0B429;
+    --subtext: rgba(223, 238, 246, 0.72);
+    --muted: rgba(223, 238, 246, 0.45);
+    --border: rgba(223, 238, 246, 0.12);
+    --card: #0A1414;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1350px; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  .canvas {
+    width: 1080px;
+    height: 1350px;
+    display: flex;
+    flex-direction: column;
+    padding: 96px;
+  }
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+    padding: 12px 22px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--accent-soft);
+  }
+  .tag .v {
+    background: var(--accent);
+    color: #050F0F;
+    padding: 3px 10px;
+    border-radius: 6px;
+    font-weight: 700;
+  }
+  .rule {
+    margin-top: 40px;
+    width: 100%;
+    height: 1px;
+    background: var(--border);
+  }
+  .content { margin-top: 56px; max-width: 880px; }
+  .headline {
+    font-size: 62px;
+    font-weight: 800;
+    line-height: 1.16;
+    letter-spacing: -0.02em;
+  }
+  .headline .hl {
+    background: linear-gradient(100deg, var(--accent-soft), var(--accent));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .list {
+    margin-top: 72px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 30px 36px;
+  }
+  .dot { width: 16px; height: 16px; border-radius: 50%; flex-shrink: 0; }
+  .dot.d1 { background: var(--accent); box-shadow: 0 0 14px 2px rgba(213,156,0,0.5); }
+  .dot.d2 { background: #3FB950; box-shadow: 0 0 14px 2px rgba(63,185,80,0.5); }
+  .dot.d3 { background: #58A6FF; box-shadow: 0 0 14px 2px rgba(88,166,255,0.5); }
+  .row .name { font-weight: 700; font-size: 30px; }
+  .row .desc { margin-left: auto; color: var(--muted); font-size: 22px; font-family: 'JetBrains Mono', monospace; }
+  .footer {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 19px;
+  }
+  .wordmark { color: var(--muted); }
+  .dots { display: flex; gap: 10px; align-items: center; }
+  .pdot { width: 10px; height: 10px; border-radius: 50%; background: rgba(223, 238, 246, 0.18); }
+  .pdot.active { background: var(--accent); width: 28px; border-radius: 6px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="tag"><span class="v">por dentro</span></div>
+    <div class="rule"></div>
+
+    <div class="content">
+      <div class="headline">3 sistemas de diseño en <span class="hl">HTML/CSS</span> puro</div>
+    </div>
+
+    <div class="list">
+      <div class="row"><span class="dot d1"></span><span class="name">Poster</span><span class="desc">grid + glow</span></div>
+      <div class="row"><span class="dot d2"></span><span class="name">Editor / git diff</span><span class="desc">estética de código</span></div>
+      <div class="row"><span class="dot d3"></span><span class="name">Bento grid</span><span class="desc">dashboard 2026</span></div>
+    </div>
+
+    <div class="footer">
+      <span class="wordmark">stron.dev</span>
+      <div class="dots">
+        <span class="pdot"></span>
+        <span class="pdot"></span>
+        <span class="pdot"></span>
+        <span class="pdot active"></span>
+        <span class="pdot"></span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
