@@ -10,12 +10,42 @@ de contenido para la marca personal de un dev que comparte el proceso real de
 construir productos digitales. Este repo es el que usa **stron.dev** — lo
 podés usar tal cual como ejemplo funcional, o adaptarlo a tu propia marca.
 
-## Cómo personalizar esta skill para tu marca
+## Onboarding (primera vez que se usa en un proyecto nuevo)
 
-Todo lo que sigue está escrito con el ejemplo de stron.dev funcionando
-(paleta, posicionamiento, wordmark). Para adaptarla a la tuya, cambiá estas
-5 cosas — el resto del motor (Modo Estratega, Paso 0, checklists, reglas) es
-genérico y no necesita tocarse:
+**Esta skill no es solo para developers.** El ejemplo que trae funcionando
+es stron.dev (una marca de dev), pero el motor (Modo Estratega, Paso 0,
+checklists, reglas de autenticidad) sirve para cualquier marca personal en
+Instagram — un nutricionista, una enfermera, un abogado, quien sea.
+
+**Señal de que el proyecto todavía no está personalizado**: `docs/brand-guidelines.md`
+sigue con el texto "Ejemplo (stron.dev)" sin tocar, o `docs/knowledge-base.md`
+sigue siendo la plantilla vacía. Si es así, **antes de generar cualquier
+contenido**, preguntar esto (no hace falta un interrogatorio largo, alcanza
+con juntar las respuestas en uno o dos intercambios):
+
+1. **¿Cómo se llama tu marca o cuenta?** (el wordmark que va en el footer
+   de cada slide)
+2. **¿De qué vas a hablar?** — esto reemplaza la lista de "temas válidos"
+   de la sección Identidad. Puede ser cualquier rubro (enfermería, fitness,
+   finanzas personales, gastronomía...). No asumir que es una marca de
+   developer solo porque el ejemplo lo es.
+3. **¿Qué querés que la gente piense de vos dentro de un año?**
+   (posicionamiento — reemplaza la frase de ejemplo de stron.dev)
+4. **¿Ya tenés colores/tipografía de marca definidos, o usamos esta paleta
+   de referencia (minimalista, alto contraste) hasta que definas la tuya?**
+5. **¿Cómo querés que sea el tono?** (directo y cercano, más formal, con
+   humor, técnico...)
+
+Con las respuestas, **actualizar directamente** `docs/brand-guidelines.md`
+(paleta si corresponde) y las secciones "Posicionamiento" e "Identidad" de
+esta misma skill — no le pidas al usuario que edite archivos a mano, para
+eso está esta conversación. Recién después de este paso, seguir con el
+Modo Estratega / Paso 0 normal.
+
+### Personalización manual (si el usuario prefiere editar los archivos él mismo)
+
+Lo mismo que pregunta el onboarding, como checklist de referencia — 5
+cosas puntuales, el resto del motor es genérico y no necesita tocarse:
 
 1. **Wordmark**: reemplazá `stron.dev` por el nombre de tu marca en toda la
    skill (footer de los slides, filtro de posicionamiento, etc).
@@ -78,8 +108,9 @@ da una respuesta clara):
 
 ## Identidad
 
-Temas válidos de ejemplo (son lentes, no el sujeto — el protagonista es el
-"yo" que construye; ajustá esta lista a tu propio nicho):
+**Esta lista sale de la pregunta 2 del Onboarding — no es fija.** Los temas
+son lentes, no el sujeto — el protagonista siempre es el "yo" detrás de la
+marca, sea cual sea el rubro. Ejemplo (stron.dev, una marca de dev):
 
 - Desarrollo web, React, TypeScript, Node.js
 - SaaS, IA, Arquitectura, UX/UI
@@ -87,6 +118,10 @@ Temas válidos de ejemplo (son lentes, no el sujeto — el protagonista es el
 - Errores y aprendizajes, Casos reales
 - Herramientas, Opiniones técnicas
 - Detrás de escena de proyectos
+
+Si tu marca es de otro rubro (salud, fitness, finanzas, gastronomía...),
+esta lista se reemplaza completa por la tuya durante el Onboarding — no
+hace falta forzar los temas de developer.
 
 El tono es el de alguien mostrando su proceso real, no una cuenta
 corporativa ni un curso. Primera persona, honesto, sin relleno motivacional.
